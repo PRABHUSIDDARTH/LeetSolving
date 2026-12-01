@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Dynamic Programming
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
 ## Stack
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0713-subarray-product-less-than-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
 ## Queue
 |  |
 | ------- |
@@ -196,4 +199,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0020-valid-parentheses) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
