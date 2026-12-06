@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1768-merge-strings-alternately) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0071-simplify-path) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0566-reshape-the-matrix) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
