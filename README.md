@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0605-can-place-flowers) |
 | [0713-subarray-product-less-than-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0713-subarray-product-less-than-k) |
+| [0739-daily-temperatures](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0746-min-cost-climbing-stairs) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1004-max-consecutive-ones-iii) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0071-simplify-path) |
+| [0739-daily-temperatures](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0739-daily-temperatures) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
@@ -259,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
