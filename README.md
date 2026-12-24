@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0746-min-cost-climbing-stairs) |
+| [0790-domino-and-tromino-tiling](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0790-domino-and-tromino-tiling) |
 | [1137-n-th-tribonacci-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1137-n-th-tribonacci-number) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Combinatorics
