@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0345-reverse-vowels-of-a-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1768-merge-strings-alternately) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0295-find-median-from-data-stream](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0295-find-median-from-data-stream) |
+| [0345-reverse-vowels-of-a-string](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1768-merge-strings-alternately) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
