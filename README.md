@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0239-sliding-window-maximum) |
+| [0334-increasing-triplet-subsequence](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0334-increasing-triplet-subsequence) |
 | [0560-subarray-sum-equals-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0605-can-place-flowers) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0011-container-with-most-water) |
 | [0179-largest-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0179-largest-number) |
+| [0334-increasing-triplet-subsequence](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0605-can-place-flowers) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prefix Sum
@@ -285,4 +287,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0319-bulb-switcher) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
