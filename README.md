@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1202-smallest-string-with-swaps) |
 | [2256-minimum-average-difference](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2295-replace-elements-in-an-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2352-equal-row-and-column-pairs) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1768-merge-strings-alternately) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0295-find-median-from-data-stream) |
 | [1202-smallest-string-with-swaps](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1202-smallest-string-with-swaps) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [3731-find-missing-elements](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/3731-find-missing-elements) |
 ## Merge Sort
 |  |
@@ -226,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1201-ugly-number-iii) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Queue
 |  |
 | ------- |
