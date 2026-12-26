@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Array
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1004-max-consecutive-ones-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1202-smallest-string-with-swaps) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2256-minimum-average-difference](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2295-replace-elements-in-an-array) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/0790-domino-and-tromino-tiling) |
 | [1137-n-th-tribonacci-number](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1137-n-th-tribonacci-number) |
+| [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PRABHUSIDDARTH/LeetSolving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Combinatorics
 |  |
