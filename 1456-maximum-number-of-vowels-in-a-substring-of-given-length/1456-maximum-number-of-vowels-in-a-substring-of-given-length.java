@@ -10,6 +10,7 @@ class Solution {
         if(isVowel(s.charAt(i-k)))count--;
         if(isVowel(s.charAt(i)))count++;
         max=Math.max(max,count);
+        if(max==k)return k;
         i++;
        }
        return max;
